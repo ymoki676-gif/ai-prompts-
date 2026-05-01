@@ -2,50 +2,86 @@
   {
     "id": 1,
     "title": "Always200 Prompt",
-    "desc": "通用AI提示词生成与管理工具，适合日常多场景使用。",
+    "desc": "通用AI提示词生成与管理工具。",
     "url": "https://prompt.always200.com",
-    "category": "综合工具",
-    "icon": "https://prompt.always200.com/favicon.ico"
+    "type": "input_tool",
+    "icon": "https://prompt.always200.com/favicon.ico",
+    "config": {
+      "placeholder": "描述你想要AI完成的任务（例如：写一封周报）...",
+      "buttonText": "生成通用 Prompt",
+      "prefix": "你现在是一名资深助手，请帮我完成：",
+      "hint": "适合各种日常办公场景"
+    }
   },
   {
     "id": 2,
     "title": "ChatGPT Shortcuts",
-    "desc": "面向ChatGPT的开源提示词社区，提供丰富的模板库。",
+    "desc": "面向ChatGPT的开源提示词社区。",
     "url": "https://prompts.chat",
-    "category": "模板库",
-    "icon": "https://prompts.chat/favicon.ico"
+    "type": "template_tool",
+    "icon": "https://prompts.chat/favicon.ico",
+    "config": {
+      "placeholder": "输入关键词，如：翻译、面试、写代码...",
+      "buttonText": "获取模板",
+      "prefix": "充当角色：",
+      "hint": "一键解锁数百个专业角色"
+    }
   },
   {
     "id": 3,
     "title": "PromptX",
-    "desc": "专业级多模态提示词优化，提升AI回复的精准度。",
+    "desc": "专业级多模态提示词优化。",
     "url": "https://promptx.deepractice.ai",
-    "category": "提示词优化",
-    "icon": "https://promptx.deepractice.ai/favicon.ico"
+    "type": "optimize_tool",
+    "icon": "https://promptx.deepractice.ai/favicon.ico",
+    "config": {
+      "placeholder": "把你想优化的简短指令发给我...",
+      "buttonText": "深度优化提示词",
+      "prefix": "请将以下初步提示词进行多维度优化：",
+      "hint": "让 AI 的回复质量提升 300%"
+    }
   },
   {
     "id": 4,
     "title": "Moonvy 月维",
-    "desc": "AI绘画与创意内容专用提示词平台，支持视觉化选择。",
+    "desc": "AI绘画与创意内容专用提示词。",
     "url": "https://moonvy.com",
-    "category": "AI绘画",
-    "icon": "https://moonvy.com/favicon.ico"
+    "type": "image_tool",
+    "icon": "https://moonvy.com/favicon.ico",
+    "config": {
+      "placeholder": "描述你想画的画面（例如：赛博朋克 少女）...",
+      "buttonText": "生成绘画咒语",
+      "prefix": "Masterpiece, best quality, ultra-detailed, ",
+      "hint": "支持自动补充画质标签"
+    }
   },
   {
     "id": 5,
     "title": "Higgsfield",
-    "desc": "专注于科研与创意类AI工具的进阶提示词资源。",
+    "desc": "专注于科研与创意类进阶资源。",
     "url": "https://higgsfield.ai",
-    "category": "科研创意",
-    "icon": "https://higgsfield.ai/favicon.ico"
+    "type": "research_tool",
+    "icon": "https://higgsfield.ai/favicon.ico",
+    "config": {
+      "placeholder": "输入你的科研课题或创意想法...",
+      "buttonText": "获取专业进阶提示词",
+      "prefix": "你是一名顶级科学家，请针对以下课题给出建议：",
+      "hint": "适合论文润色、逻辑梳理"
+    }
   },
   {
     "id": 6,
     "title": "Awesome Copilot",
-    "desc": "GitHub Copilot 提示词开源合集，程序员开发必备。",
-    "url": "https://awesome-copilot.github.com",
-    "category": "编程辅助",
-    "icon": "https://github.com/favicon.ico"
+    "desc": "GitHub Copilot 提示词开源合集。",
+    "url": "https://github.com/favicon.ico",
+    "type": "code_tool",
+    "icon": "https://github.com/favicon.ico",
+    "config": {
+      "placeholder": "输入你想要实现的功能（例如：Python 爬虫）...",
+      "buttonText": "生成代码注释提示",
+      "prefix": "# I want you to act as an expert developer. ",
+      "hint": "程序员专用的提效神器"
+    }
   }
 ]
 
